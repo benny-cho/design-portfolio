@@ -27,15 +27,17 @@
 		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>
 		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/debug.addIndicators.min.js"></script>
 		<script type="text/javascript" src="custom/design/js/swiper-bundle.min.js"></script>
+		<script type="text/javascript" src="custom/design/js/fancybox.js"></script>
 		<script type="text/javascript" src="custom/design/js/custom.js"></script>
 
 		<!-- CUSTOM CSS -->
 		<link rel="shortcut icon" href="custom/design/favicon.ico" type="image/x-icon" />
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Rock+Salt&family=Solway:wght@300;400;500;700;800&display=swap">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&display=swap&family=Caveat:wght@400..700&family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
 		<link rel="stylesheet" type="text/css" href="custom/design/css/swiper-bundle.min.css" />
 		<link rel="stylesheet" type="text/css" href="custom/fonts/fa7/all.min.css" />
+		<link rel="stylesheet" type="text/css" href="custom/design/css/fancybox.css" />
 		<link rel="stylesheet" type="text/css" href="custom/design/css/style.css" />
 	</head>
 
@@ -46,10 +48,12 @@
 		<nav class="">
 			<a href="/design-portfolio" class="logo">
 				<span>B</span>
-				<span>.</span>
+				<span class="dot">.</span>
+				<span>C</span>
+				<span class="dot">.</span>
 			</a>
 			<a href="index.html#work" class="return">
-				<i class="far fa-angle-left"></i>Back
+				<i class="far fa-angle-left"></i>Return Home
 			</a>
 			<ul>
 				<li id="nav-about"><a href="index.html#about">About</a></li>
@@ -61,33 +65,61 @@
 
 
 		<main>
-			
+
 			<section class="interior-header">
 				<div class="container-fluid">
 					<div class="row">
-						<div class="col-md-5 col-sm-12 col-xs-12">
-							<div class="interior-title">
-								<span class="h2">Lemon Bay Golf Club</span>
+						<div class="col-xs-12">
+							<div class="interior-header-title">
+								<span class="h5">Featured Project:</span>
+								<span class="h1"><span class="underline">Lemon Bay Golf Club</span></span>
 							</div>
-							<div class="interior-items-wrapper">
-								<div class="interior-items">
+						</div>
+						<div class="col-md-7 col-sm-12 col-xs-12">
+							<div class="interior-header-text">
+								<span class="h2">Client Overview</span>
+								<div class="paragraph">
+									<p><a href="https://www.lemonbaygolfclub.com/" target="_blank">Lemon Bay Golf Club</a> is a Certified Audubon Cooperative Sanctuary in southwestern Florida with an 8-acre eagle preserve, an active golf membership, and a commitment to environmental conservation.</p>
+								</div>
+								<ul>
+									<li>Eagle preserve and wildlife sanctuary</li>
+									<li>Friendly, social community</li>
+									<li>Family oriented</li>
+								</ul>
+							</div>
+							<div class="interior-header-text">
+								<span class="h2">Project Goals</span>
+								<div class="paragraph">
+									<p>The stakeholders wanted to create a modern, contemporary look that would appeal to a family-oriented demographic. The website needed to convey a sense of tranquility and connection to nature while highlighting the club's unique amenities and bright atmosphere.</p>
+								</div>
+								<ul>
+									<li>A modern contemporary look</li>
+									<li>Family-friendly vibe</li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-5 col-sm-12 col-xs-12">
+							<div class="interior-header-items-wrapper">
+								<div class="interior-header-items">
 									<span class="h5">Services</span>
 									<span class="category">Web Design</span>
-									<span class="category">Graphic Design</span>
 									<span class="category">Front-End Development</span>
-									<span class="category">Branding</span>
+									<span class="category">Brand Identity</span>
+									<span class="category">WCAG (2.2 AA)</span>
 								</div>
-								<div class="interior-items">
-									<span class="h5">Tools & Languages</span>
+								<div class="interior-header-items">
+									<span class="h5">Design Software</span>
 									<span class="category">Figma</span>
 									<span class="category">Photoshop</span>
+									<span class="category">Illustrator</span>
+								</div>
+								<div class="interior-header-items">
+									<span class="h5">Development Languages</span>
 									<span class="category">HTML</span>
 									<span class="category">CSS</span>
 									<span class="category">JavaScript</span>
 								</div>
 							</div>
-						</div>
-						<div class="col-md-7 col-sm-12 col-xs-12">
 							<div class="interior-header-img">
 								<img src="custom/design/images/mac-lemonbay.png" alt="" class="img-contain">
 							</div>
@@ -96,60 +128,128 @@
 				</div>
 			</section>
 
+
+
 			<section class="interior-body">
 				<div class="container-fluid">
-					<div class="row">
-						<div class="col-md-8 col-sm-12 col-xs-12">
-							<div class="interior-text">
-								<p><strong>Lemon Bay Golf Club</strong> is a small club in southwestern Florida in need of a modern take on their playful branding.</p>
-								<p>The club is an Audubon Cooperative Sanctuary with an 8-acre eagle preserve on the course. I created an illustrated map of the property featuring an animated eagle to highlight their uniqueness. This design uses a clean grid layout with a soft green & sand color palette and gentle typography to convey a peaceful, zen-like experience of a wilderness sanctuary.</p>
-								<a href="https://www.lemonbaygolfclub.com" target="_blank" class="button">View Website<i class="fas fa-arrow-up-right-from-square"></i></a>
+					<div class="interior-body-panel">
+						<div class="interior-body-header">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h2">Strategy & Concept</span>
+								</div>
 							</div>
 						</div>
-					</div>
-					<div class="interior-grid">
 						<div class="row">
-							<div class="col-md-6 col-sm-12 col-xs-12 no-padding">
-								<div class="interior-grid-img img-1">
-									<img src="custom/design/images/screenshot-lemonbay-2.jpg" alt="" class="img-cover">
+							<div class="col-xs-12 no-padding">
+								<div class="interior-body-img lemonbay-img-typo">
+									<img src="custom/design/images/screenshot-lemonbay-typography.png" alt="" class="img-contain" loading="lazy">
 								</div>
 							</div>
 							<div class="col-md-6 col-sm-12 col-xs-12 no-padding">
-								<div class="interior-grid-img img-2">
-									<img src="custom/design/images/screenshot-lemonbay-3.jpg" alt="" class="img-contain">
+								<div class="interior-body-text">
+									<span class="h3">Color Palette</span>
+									<p>The official club colors are seen in the logo &mdash; forest green paired against a vibrant yellow. I expanded on that palette, introducing softer tones to create a harmonious and inviting atmosphere that reflects the club's natural surroundings.</p>
 								</div>
-								<div class="interior-grid-img img-3">
-									<img src="custom/design/images/screenshot-lemonbay-4.jpg" alt="" class="img-cover">
+							</div>
+							<div class="col-md-6 col-sm-12 col-xs-12 no-padding">
+								<div class="interior-body-text">
+									<span class="h3">Typography</span>
+									<p>A blend of traditional and modern typefaces was used to create a gentle atmosphere and a readable experience. The client was also excited to see script fonts sprinkled thoughtfully throughout the design as I felt it added a welcoming touch to reflect the club's friendly, outgoing membership.</p>
 								</div>
-								<div class="interior-grid-img img-4">
-									<img src="custom/design/images/screenshot-lemonbay-5.jpg" alt="" class="img-cover">
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-xs-12 no-padding">
+								<div class="interior-body-img lemonbay-img-logos">
+									<img src="custom/design/images/screenshot-lemonbay-logos.png" alt="" class="img-contain">
+								</div>
+								<div class="interior-body-img lemonbay-img-accents">
+									<img src="custom/design/images/screenshot-lemonbay-accents.png" alt="" class="img-contain">
 								</div>
 							</div>
 						</div>
 					</div>
-					<div class="interior-return">
-						<a href="index.html#work"><i class="far fa-angle-left"></i>Go Back</a>
+					<div class="interior-body-panel">
+						<div class="interior-body-header">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h2">Functionality & Interactivity</span>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3">Illustrated Map</span>
+									<p>The club's property is home to an 8-acre eagle preserve, a unique feature that sets it apart from other golf courses, so I used Adobe Illustrator to create a map of the property featuring an animated eagle to highlight this special aspect of the club.</p>
+								</div>
+								<div class="interior-body-text">
+									<span class="h3">ScrollMagic JS Animations</span>
+									<p>I implemented scroll-triggered animations to enhance the user experience and create a more engaging journey through the content. The JavaScript triggers the eagle flying into view as the user views the illustrated map and also triggers subtle fade-in animations as the user scrolls in & out of content sections.</p>
+								</div>
+							</div>
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-img lemonbay-img-map">
+									<img src="custom/design/images/screenshot-lemonbay-map.jpg" alt="" class="img-contain" loading="lazy">
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="interior-body-panel">
+						<div class="interior-body-header-alt">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h5">Figma Mockup Screenshots</span>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-xs-12">
+								<a href="custom/design/images/screenshot-lemonbay-1.jpg" class="interior-body-img lemonbay-img-screenshot-1" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-lemonbay-1.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-lemonbay-2.jpg" class="interior-body-img lemonbay-img-screenshot-2" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-lemonbay-2.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-lemonbay-3.jpg" class="interior-body-img lemonbay-img-screenshot-3" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-lemonbay-3.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-lemonbay-4.jpg" class="interior-body-img lemonbay-img-screenshot-4" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-lemonbay-4.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-lemonbay-5.png" class="interior-body-img lemonbay-img-screenshot-5" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-lemonbay-5.png" alt="" class="img-contain" loading="lazy">
+								</a>
+							</div>
+						</div>
 					</div>
 				</div>
 			</section>
-
-			<div class="main-bg">
-				<img src="custom/design/images/bg-texture.jpg" alt="" class="img-contain" loading="lazy">
-			</div>
 
 		</main>
 
 
 
-
-
 		
-
-
-
 		<footer>
-			
+			<div class="container-fluid">
+				<div class="row">
+					<div class="col-md-6 col-sm-12 col-xs-12">
+						<div class="footer-return">
+							<a href="index.html#work"><i class="far fa-angle-left"></i>Return Home</a>
+						</div>
+					</div>
+					<div class="col-md-6 col-sm-12 col-xs-12">
+						<div class="footer-next text-end">
+							<a href="hideawaybeach.html">Next Project<i class="far fa-angle-right"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
 		</footer>
+
+
 	</body>
 
 </html>

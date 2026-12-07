@@ -27,15 +27,17 @@
 		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>
 		<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/debug.addIndicators.min.js"></script>
 		<script type="text/javascript" src="custom/design/js/swiper-bundle.min.js"></script>
+		<script type="text/javascript" src="custom/design/js/fancybox.js"></script>
 		<script type="text/javascript" src="custom/design/js/custom.js"></script>
 
 		<!-- CUSTOM CSS -->
 		<link rel="shortcut icon" href="custom/design/favicon.ico" type="image/x-icon" />
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Rock+Salt&family=Solway:wght@300;400;500;700;800&display=swap">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&display=swap&family=Caveat:wght@400..700&family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
 		<link rel="stylesheet" type="text/css" href="custom/design/css/swiper-bundle.min.css" />
 		<link rel="stylesheet" type="text/css" href="custom/fonts/fa7/all.min.css" />
+		<link rel="stylesheet" type="text/css" href="custom/design/css/fancybox.css" />
 		<link rel="stylesheet" type="text/css" href="custom/design/css/style.css" />
 	</head>
 
@@ -46,10 +48,12 @@
 		<nav class="">
 			<a href="/design-portfolio" class="logo">
 				<span>B</span>
-				<span>.</span>
+				<span class="dot">.</span>
+				<span>C</span>
+				<span class="dot">.</span>
 			</a>
 			<a href="index.html#work" class="return">
-				<i class="far fa-angle-left"></i>Back
+				<i class="far fa-angle-left"></i>Return Home
 			</a>
 			<ul>
 				<li id="nav-about"><a href="index.html#about">About</a></li>
@@ -65,89 +69,207 @@
 			<section class="interior-header">
 				<div class="container-fluid">
 					<div class="row">
-						<div class="col-md-5 col-sm-12 col-xs-12">
-							<div class="interior-title">
-								<span class="h2">Houston Country Club</span>
+						<div class="col-xs-12">
+							<div class="interior-header-title">
+								<span class="h5">Featured Project:</span>
+								<span class="h1"><span class="underline">Houston Country Club</span></span>
 							</div>
-							<div class="interior-items-wrapper">
-								<div class="interior-items">
+						</div>
+						<div class="col-md-7 col-sm-12 col-xs-12">
+							<div class="interior-header-text">
+								<span class="h2">Client Overview</span>
+								<div class="paragraph">
+									<p><a href="https://www.houstoncc.com/" target="_blank">Houston Country Club</a> is a luxurious, exclusive, traditional private club in Houston, TX. This club has a 116-year history and a long-standing brand that has remained consistent throughout much of its existence.</p>
+								</div>
+								<ul>
+									<li>Exclusive, historic</li>
+									<li>Long-standing brand</li>
+								</ul>
+							</div>
+							<div class="interior-header-text">
+								<span class="h2">Project Goals</span>
+								<div class="paragraph">
+									<p>While most of my clients are usually in need of a brand referesh (or major overhaul), Houston Country Club already had a very strong, established brand with strict guidelines to work with. Their greatest need was an improved user experience on the members' side of the website where all of the action happens &mdash; booking events, managing reservations, communicating with other members.</p>
+								</div>
+								<ul>
+									<li>Improve UX for members</li>
+									<li>Reinforce existing brand</li>
+								</ul>
+							</div>
+						</div>
+						<div class="col-md-5 col-sm-12 col-xs-12">
+							<div class="interior-header-items-wrapper">
+								<div class="interior-header-items">
 									<span class="h5">Services</span>
 									<span class="category">Web Design</span>
+									<span class="category">Graphic Design</span>
 									<span class="category">Front-End Development</span>
+									<span class="category">Brand Identity</span>
+									<span class="category">WCAG (2.2 AA)</span>
 								</div>
-								<div class="interior-items">
-									<span class="h5">Tools & Languages</span>
+								<div class="interior-header-items">
+									<span class="h5">Design Software</span>
 									<span class="category">Figma</span>
 									<span class="category">Photoshop</span>
+									<span class="category">Illustrator</span>
+								</div>
+								<div class="interior-header-items">
+									<span class="h5">Development Languages</span>
 									<span class="category">HTML</span>
 									<span class="category">CSS</span>
 									<span class="category">JavaScript</span>
 								</div>
 							</div>
-						</div>
-						<div class="col-md-7 col-sm-12 col-xs-12">
 							<div class="interior-header-img">
-								<img src="custom/design/images/mac-houston.png" alt="" class="img-contain">
+								<img src="custom/design/images/mac-houston.png" alt="" class="img-contain" loading="lazy">
 							</div>
 						</div>
 					</div>
 				</div>
 			</section>
+
+
 
 			<section class="interior-body">
 				<div class="container-fluid">
-					<div class="row">
-						<div class="col-md-8 col-sm-12 col-xs-12">
-							<div class="interior-text">
-								<p><strong>Houston Country Club</strong> is an exclusive, traditional club that asked my team to focus on optimizing the members' web experience.</p>
-								<p>My approach for this project was to build clear & easy access points for members to drill into frequently used items. The client had a firmly established Brand Guide so we carefully sourced & crafted illustrations to add more character and personality to the design.</p>
-								<a href="https://www.houstoncc.com/" target="_blank" class="button">View Website<i class="fas fa-arrow-up-right-from-square"></i></a>
+					<div class="interior-body-panel">
+						<div class="interior-body-header">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h2">Strategy & Concept</span>
+								</div>
 							</div>
 						</div>
-					</div>
-					<div class="interior-grid">
 						<div class="row">
-							<div class="col-md-6 col-sm-12 col-xs-12 no-padding">
-								<div class="interior-grid-img img-1">
-									<img src="custom/design/images/screenshot-houston-2.jpg" alt="" class="img-cover">
+							<div class="col-xs-12">
+								<div class="interior-body-img houston-img-mood">
+									<img src="custom/design/images/screenshot-houston-moodboard.png" alt="" class="img-contain" loading="lazy">
+								</div>
+								<div class="interior-body-img houston-img-typo">
+									<img src="custom/design/images/screenshot-houston-typography.png" alt="" class="img-contain" loading="lazy">
 								</div>
 							</div>
-							<div class="col-md-6 col-sm-12 col-xs-12 no-padding">
-								<div class="interior-grid-img img-2">
-									<img src="custom/design/images/screenshot-houston-3.jpg" alt="" class="img-contain">
+						</div>
+						<div class="row">
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3">Colors & Typography</span>
+									<p>I followed the client's existing brand guide and incorporated all of their fonts, colors, gradients, and accents to keep the brand consistent across the website.</p>
+									<p>Designing within boundaries is a fun challenge as it forces you to get out of your comfort zone. Design decisions become less subjective and require creativity in composition and color usage to maintain direction. Different considerations arise when expressing ideas or solving business needs such as accessibility and usability.</p>
 								</div>
-								<div class="interior-grid-img img-3">
-									<img src="custom/design/images/screenshot-houston-4.jpg" alt="" class="img-contain">
+							</div>
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3">Expanding On The Existing Brand</span>
 								</div>
-								<div class="interior-grid-img img-4">
-									<img src="custom/design/images/screenshot-houston-5.jpg" alt="" class="img-cover">
+								<div class="interior-body-img houston-img-accents">
+									<img src="custom/design/images/screenshot-houston-accents.png" alt="" class="img-contain" loading="lazy">
+								</div>
+								<div class="interior-body-text">
+									<p>I created a small collection of icons to expand on the brand while treading lightly. The icons have a hand-drawn appearance with thin strokes and a soft gray tone to feel traditional and elegant which aligns nicely with the existing brand identity. The client was excited to introduce new design elements and I was proud to add my touch to a prestigious brand.</p>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-xs-12">
+								<div class="interior-body-img houston-img-research">
+									<img src="custom/design/images/screenshot-houston-research.png" alt="" class="img-contain" loading="lazy">
+								</div>
+							</div>
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3">User Testing & Research</span>
+									<p>One of the pain points identified during the research & inspiration phase was the older demographic often found the Main Navigation on their previous website was difficult to use. They reported it was time-consuming to find information as it was scattered across numerous dropdown menus.</p>
+									<p>Through user testing and feedback sessions, I was able to identify the most commonly sought-out links and improve accessibility and usability by building a highly visible 'Quick Links' section.</p>
+								</div>
+							</div>
+							<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3"><u>Solution</u>: Quick Links</span>
+									<p>My solution to this problem was to create a large image-driven sub-navigation area titled 'Quick Links' placed directly below the hero banner image. Members can easily access important information and the club can manage the items inside.</p>
 								</div>
 							</div>
 						</div>
 					</div>
-					<div class="interior-return">
-						<a href="index.html#work"><i class="far fa-angle-left"></i>Go Back</a>
+					<div class="interior-body-panel">
+						<div class="interior-body-header">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h2">Functionality & Interactivity</span>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-md-6 col-xs-12">
+								<div class="interior-body-img houston-img-news">
+									<img src="custom/design/images/screenshot-houston-news.jpg" alt="" class="img-contain" loading="lazy">
+								</div>
+								<div class="interior-body-text">
+									<p>It's an exercise in thinking through the possibilities and outcomes. What if the client doesn't have an image for a certain event? What if a longer title spills onto multiple lines &mdash; how does the design accommodate gaps or changes in the layout? Projects like this are a great example of the benefit of understanding both sides of the equation in terms of design and development.</p>
+								</div>
+								<div class="interior-body-img houston-img-timeline">
+									<img src="custom/design/images/screenshot-houston-timeline.jpg" alt="" class="img-contain" loading="lazy">
+								</div>
+							</div>
+							<div class="col-md-6 col-xs-12">
+								<div class="interior-body-text">
+									<span class="h3">Displaying Data & Managing Content</span>
+									<p>The client had many calls-to-action and different types of content to feature. They needed a way to manage it efficiently, so through feedback and wireframing, I developed several content sections that not only adhered to the brand standards but also connected seamlessly to our CMS allowing admins to easily push new content or events.</p>
+								</div>
+								<div class="interior-body-img houston-img-calendar">
+									<img src="custom/design/images/screenshot-houston-calendar.png" alt="" class="img-contain" loading="lazy">
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="interior-body-panel">
+						<div class="interior-body-header-alt">
+							<div class="row">
+								<div class="col-xs-12">
+									<span class="h5">Figma Mockup Screenshots</span>
+								</div>
+							</div>
+						</div>
+						<div class="row">
+							<div class="col-xs-12">
+								<a href="custom/design/images/screenshot-houston-1.jpg" class="interior-body-img houston-img-screenshot-1" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-houston-1.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-houston-2.jpg" class="interior-body-img houston-img-screenshot-2" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-houston-2.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+								<a href="custom/design/images/screenshot-houston-3.jpg" class="interior-body-img houston-img-screenshot-3" data-fancybox="gallery">
+									<img src="custom/design/images/screenshot-houston-3.jpg" alt="" class="img-contain" loading="lazy">
+								</a>
+							</div>
+						</div>
 					</div>
 				</div>
 			</section>
-
-			<div class="main-bg">
-				<img src="custom/design/images/bg-texture.jpg" alt="" class="img-contain" loading="lazy">
-			</div>
 
 		</main>
 
 
 
 
-
+		<footer>
+			<div class="container-fluid">
+				<div class="row">
+					<div class="col-md-6 col-sm-12 col-xs-12">
+						<div class="footer-return">
+							<a href="index.html#work"><i class="far fa-angle-left"></i>Return Home</a>
+						</div>
+					</div>
+					<div class="col-md-6 col-sm-12 col-xs-12">
+						<div class="footer-next text-end">
+							<a href="uclub.html">Next Project<i class="far fa-angle-right"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
 		
 
-
-
-		<footer>
-			
-		</footer>
 	</body>
 
 </html>
