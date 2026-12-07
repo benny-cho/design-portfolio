@@ -3,9 +3,11 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    if (sessionStorage.length == 0 && document.querySelector('html').classList.contains('homepage')) {
-        loadingAnimation();
-    }
+    Fancybox.bind('[data-fancybox]');
+
+    // if (sessionStorage.length == 0 && document.querySelector('html').classList.contains('homepage')) {
+    //     loadingAnimation();
+    // }
 
     if (!document.querySelector('html').classList.contains('homepage')) {
         document.querySelector('nav').classList.add('scrolled');
@@ -40,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (document.querySelector('html').classList.contains('homepage')) {
         function updateNav() {
-            nav.classList.toggle("scrolled", window.scrollY >= 100);
+            nav.classList.toggle("scrolled", window.scrollY >= 50);
         }
     
         window.addEventListener("scroll", updateNav);
@@ -63,10 +65,10 @@ function loadingAnimation() {
         document.querySelector('.hp-banner-image').classList.remove('loaded');
         document.querySelector('.loading-animation').classList.remove('loaded');
         document.querySelector('body').classList.remove('hold');
-    }, 5000);
+    }, 3000);
     setTimeout(() => {
         document.querySelector('nav').classList.add('loaded');
-    }, 6500);
+    }, 3500);
     
     sessionStorage.setItem('hasRun', 'true');
 
