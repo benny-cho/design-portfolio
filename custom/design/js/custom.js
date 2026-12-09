@@ -3,11 +3,10 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    Fancybox.bind('[data-fancybox]');
 
-    // if (sessionStorage.length == 0 && document.querySelector('html').classList.contains('homepage')) {
-    //     loadingAnimation();
-    // }
+    //FANCYBOX for modals//
+
+    Fancybox.bind('[data-fancybox]');
 
     if (!document.querySelector('html').classList.contains('homepage')) {
         document.querySelector('nav').classList.add('scrolled');
@@ -30,6 +29,45 @@ document.addEventListener("DOMContentLoaded", function () {
         .setClassToggle(element, "is-visible")
         .addTo(controller);
     });
+
+
+
+
+    const name = document.querySelectorAll('.my-work-filters-tags .category');
+
+    name.forEach((e) => {
+        e.addEventListener('click', () => {
+
+            if (e.classList.contains('active')) {
+                e.classList.remove('active');
+            } else {
+                e.classList.add('active');
+            }
+            
+            const unmatchingDivs = document.querySelectorAll(`.main-group:not(.${e.id})`);
+
+            unmatchingDivs.forEach(div => {
+                if (div.classList.contains('hide-me')) {
+                    div.classList.remove('hide-me', 'locked');
+                } else {
+                    div.classList.add('hide-me');
+                }
+            });
+
+
+            const matchingDivs = document.querySelectorAll(`.main-group.${e.id}`);
+
+            matchingDivs.forEach(div => {
+                if (div.classList.contains('locked')) {
+                    div.classList.remove('locked');
+                } else {
+                    div.classList.add('locked');
+                }
+            });
+        });
+    });
+
+
 });
 
 
