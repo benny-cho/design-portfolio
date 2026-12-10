@@ -646,7 +646,7 @@ a.button i
     content: '';
     pointer-events: none;
 
-    background-image: url('/custom/design/images/underline.svg');
+    background-image: url('custom/design/images/underline.svg');
     background-repeat: no-repeat;
     background-size: contain;
 }
@@ -873,7 +873,7 @@ a.button i
     content: '';
     pointer-events: none;
 
-    background-image: url('/custom/design/images/underline.svg');
+    background-image: url('custom/design/images/underline.svg');
     background-repeat: no-repeat;
     background-size: contain;
 }
@@ -954,7 +954,7 @@ a.button i
     content: '';
     pointer-events: none;
 
-    background-image: url('/custom/design/images/underline.svg');
+    background-image: url('custom/design/images/underline.svg');
     background-repeat: no-repeat;
     background-size: contain;
 }
@@ -1388,7 +1388,7 @@ a.button i
     content: '';
     pointer-events: none;
 
-    background-image: url('/custom/design/images/underline.svg');
+    background-image: url('custom/design/images/underline.svg');
     background-repeat: no-repeat;
     background-size: contain;
 }
@@ -1580,7 +1580,7 @@ a.button i
     content: '';
     pointer-events: none;
 
-    background-image: url('/custom/design/images/underline.svg');
+    background-image: url('custom/design/images/underline.svg');
     background-repeat: no-repeat;
     background-size: contain;
 }
