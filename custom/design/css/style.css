@@ -911,10 +911,6 @@ a.button i
     position: relative;
     z-index: 10;
 }
-.my-work .container-fluid .row:nth-child(2)
-{
-    justify-content: center;
-}
 .my-work-header
 {
     position: relative;
@@ -2757,6 +2753,20 @@ a.button i
 {
     padding: 0 50px;
 }
+@media (max-width: 767px)
+{
+    .interior-body-img.shd-img-typo
+    {
+        padding: 0 30px;
+    }
+}
+@media (max-width: 575px)
+{
+    .interior-body-img.shd-img-typo
+    {
+        padding: 0 10px;
+    }
+}
 .interior-body-img.shd-img-examples
 {
     padding: 50px 100px;
@@ -2767,11 +2777,60 @@ a.button i
 {
     padding: 0 50px;
 }
+@media (max-width: 767px)
+{
+    .interior-body-img.shd-img-cards,
+    .interior-body-img.shd-img-shirt,
+    .interior-body-img.shd-img-bottle
+    {
+        padding: 0 0 50px;
+    }
+}
 .interior-body-img.shd-img-cards img,
 .interior-body-img.shd-img-shirt img,
 .interior-body-img.shd-img-bottle img
 {
     max-height: 300px;
+}
+.interior-body-img.lodo-img-guide
+{
+    padding: 0 30px 150px;
+}
+.interior-body-img.lodo-img-typo
+{
+    padding: 0 0 150px 0;
+}
+@media (max-width: 767px)
+{
+    .interior-body-img.lodo-img-typo
+    {
+        padding: 50px 50px 100px;
+    }
+}
+@media (max-width: 575px)
+{
+    .interior-body-img.lodo-img-typo
+    {
+        padding: 50px 15px 100px;
+    }
+}
+.interior-body-img.lodo-img-examples
+{
+    padding: 0 30px 100px;
+}
+@media (max-width: 767px)
+{
+    .interior-body-img.lodo-img-examples
+    {
+        padding: 30px 20px 100px;
+    }
+}
+@media (max-width: 575px)
+{
+    .interior-body-img.lodo-img-examples
+    {
+        padding: 30px 10px 100px;
+    }
 }
 
 nav
