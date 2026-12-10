@@ -158,42 +158,31 @@
 					<section class="my-work scroll-animation" id="work">
 						<div class="container-fluid">
 							<div class="row">
-								<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="col-xs-12">
 									<div class="my-work-header scroll-animation">
 										<span class="h1">My Work</span>
 										<div class="paragraph">A collection of my recent and favorite projects in web design, brand development, and UX/UI.</div>
 									</div>
 								</div>
-								<div class="col-md-6 col-sm-12 col-xs-12">
+								<div class="col-xs-12">
 									<div class="my-work-filters">
 										<div class="my-work-filters-select">
 											<span>Filter Projects by Category:</span>
 										</div>
 										<div class="my-work-filters-tags">
-											<div>
-												<span class="category" id="category-web">Website Design</span>
-											</div>
-											<div>
-												<span class="category" id="category-graphic">Graphic Design</span>
-											</div>
-											<div>
-												<span class="category" id="category-print">Print & Logo Design</span>
-											</div>
-											<div>
-												<span class="category" id="category-frontend">Front-End Development</span>
-											</div>
-											<div>
-												<span class="category" id="category-identity">Brand Identity</span>
-											</div>
-											<div>
-												<span class="category" id="category-marketing">Marketing</span>
-											</div>
+											<span class="category" data-category="web">Website Design</span>
+											<span class="category" data-category="graphic">Graphic Design</span>
+											<span class="category" data-category="print">Print & Logo Design</span>
+											<span class="category" data-category="frontend">Front-End Development</span>
+											<span class="category" data-category="brand">Brand Identity</span>
+											<span class="category" data-category="marketing">Marketing</span>
+											<span class="clear-filters" id="clearFilters"><i class="far fa-circle-xmark"></i>Clear All</span>
 										</div>
 									</div>
 								</div>
 							</div>
 							<div class="row">
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web frontend brand">
 									<div class="my-work-item">
 										<a href="mirasol.html" class="my-work-item-wrapper">
 											<div class="my-work-item-tags">
@@ -216,7 +205,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-graphic category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web graphic frontend brand">
 									<div class="my-work-item">
 										<a href="lemonbay.html" class="my-work-item-wrapper">
 											<div class="my-work-item-tags">
@@ -240,7 +229,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-graphic category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web graphic frontend brand">
 									<div class="my-work-item">
 										<a href="hideawaybeach.html" class="my-work-item-wrapper">
 											<div class="my-work-item-tags">
@@ -264,7 +253,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-graphic category-frontend">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web graphic frontend">
 									<div class="my-work-item">
 										<a href="houston.html" class="my-work-item-wrapper">
 											<div class="my-work-item-tags">
@@ -286,7 +275,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-graphic category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web graphic frontend brand">
 									<div class="my-work-item">
 										<a href="uclub.html" class="my-work-item-wrapper no-url">
 											<div class="my-work-item-tags">
@@ -310,7 +299,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-graphic category-print category-marketing">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="graphic print marketing">
 									<div class="my-work-item">
 										<a href="cmaa.html" class="my-work-item-wrapper no-url">
 											<div class="my-work-item-tags">
@@ -331,7 +320,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web frontend brand">
 									<div class="my-work-item">
 										<a href="addison.html" class="my-work-item-wrapper no-url">
 											<div class="my-work-item-tags">
@@ -353,7 +342,7 @@
 										</div>
 									</div>
 								</div>
-								<div class="col-lg-4 col-md-6 col-sm-12 col-xs-12 main-group category-web category-graphic category-frontend category-identity">
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="web graphic frontend brand">
 									<div class="my-work-item">
 										<a href="tcc.html" class="my-work-item-wrapper no-url">
 											<div class="my-work-item-tags">
@@ -373,6 +362,27 @@
 										<div class="my-work-item-details">
 											<span class="deets"><a href="tcc.html">View Project Details<i class="fas fa-plus"></i></a></span>
 											<span class="withlink"><a href="https://www.tcc1882.org/" target="_blank">View Website<i class="fas fa-arrow-up-right-from-square"></i></a></span>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-3 col-md-4 col-sm-12 col-xs-12 main-group" data-categories="print graphic brand">
+									<div class="my-work-item">
+										<a href="stayhungry.html" class="my-work-item-wrapper no-url">
+											<div class="my-work-item-tags">
+												<span class="category">Logo Design</span>
+												<span class="category">Graphic Design</span>
+												<span class="category">Brand Identity</span>
+											</div>
+											<div class="my-work-item-img scroll-animation">
+												<img src="custom/design/images/screenshot-shd-1.jpg" alt="" class="img-cover">
+											</div>
+										</a>
+										<div class="my-work-item-desc">
+											<span class="h5">Stay Hungry Digital</span>
+											<span class="date">May 2024</span>
+										</div>
+										<div class="my-work-item-details">
+											<span class="deets"><a href="stayhungry.html">View Project Details<i class="fas fa-plus"></i></a></span>
 										</div>
 									</div>
 								</div>
