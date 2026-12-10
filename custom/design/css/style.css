@@ -1694,6 +1694,14 @@ a.button i
 
     box-shadow: -10px 10px 16px rgba(0, 0, 0, .1);
 }
+.interior-header-img.lodo-img-journal
+{
+    padding: 0 50px;
+}
+.interior-header-img.lodo-img-journal img
+{
+    height: 250px;
+}
 .interior-header-testimonial
 {
     padding: 0 30px;
