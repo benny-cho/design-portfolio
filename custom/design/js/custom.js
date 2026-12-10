@@ -8,6 +8,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     Fancybox.bind('[data-fancybox]');
 
+
+    //ScrollMagic//
+
     if (!document.querySelector('html').classList.contains('homepage')) {
         document.querySelector('nav').classList.add('scrolled');
     }
@@ -33,38 +36,70 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-    const name = document.querySelectorAll('.my-work-filters-tags .category');
+    //Project Filters//
+    const categories = document.querySelectorAll("span.category");
+    const groups = document.querySelectorAll("div.main-group");
+    const clearButton = document.getElementById("clearFilters");
 
-    name.forEach((e) => {
-        e.addEventListener('click', () => {
+    let selectedCategories = [];
 
-            if (e.classList.contains('active')) {
-                e.classList.remove('active');
-            } else {
-                e.classList.add('active');
-            }
-            
-            const unmatchingDivs = document.querySelectorAll(`.main-group:not(.${e.id})`);
+    function filterGroups() {
 
-            unmatchingDivs.forEach(div => {
-                if (div.classList.contains('hide-me')) {
-                    div.classList.remove('hide-me', 'locked');
-                } else {
-                    div.classList.add('hide-me');
-                }
-            });
+        groups.forEach(group => {
 
+            const groupCategories = group.dataset.categories
+                .split(/\s+/);
 
-            const matchingDivs = document.querySelectorAll(`.main-group.${e.id}`);
+            const matches = selectedCategories.length === 0 ||
+                selectedCategories.some(cat =>
+                    groupCategories.includes(cat)
+                );
 
-            matchingDivs.forEach(div => {
-                if (div.classList.contains('locked')) {
-                    div.classList.remove('locked');
-                } else {
-                    div.classList.add('locked');
-                }
-            });
+            group.style.display = matches ? "" : "none";
+
         });
+
+    }
+
+    // Category selection
+    categories.forEach(category => {
+
+        category.addEventListener("click", function () {
+
+            const value = this.dataset.category;
+
+            if (selectedCategories.includes(value)) {
+
+                selectedCategories = selectedCategories.filter(
+                    item => item !== value
+                );
+
+                this.classList.remove("active");
+
+            } else {
+
+                selectedCategories.push(value);
+                this.classList.add("active");
+
+            }
+
+            filterGroups();
+
+        });
+
+    });
+
+    // Clear all filters
+    clearButton.addEventListener("click", function () {
+
+        selectedCategories = [];
+
+        categories.forEach(category => {
+            category.classList.remove("active");
+        });
+
+        filterGroups();
+
     });
 
 
@@ -92,23 +127,23 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
-function loadingAnimation() {
+// function loadingAnimation() {
     
-    document.querySelector('body').classList.add('hold');
-    document.querySelector('.hp-banner-image').classList.add('loaded');
-    document.querySelector('.loading-animation').classList.add('loaded');
-    document.querySelector('nav').classList.remove('loaded');
+//     document.querySelector('body').classList.add('hold');
+//     document.querySelector('.hp-banner-image').classList.add('loaded');
+//     document.querySelector('.loading-animation').classList.add('loaded');
+//     document.querySelector('nav').classList.remove('loaded');
     
-    setTimeout(() => {
-        document.querySelector('.hp-banner-image').classList.remove('loaded');
-        document.querySelector('.loading-animation').classList.remove('loaded');
-        document.querySelector('body').classList.remove('hold');
-    }, 3000);
-    setTimeout(() => {
-        document.querySelector('nav').classList.add('loaded');
-    }, 3500);
+//     setTimeout(() => {
+//         document.querySelector('.hp-banner-image').classList.remove('loaded');
+//         document.querySelector('.loading-animation').classList.remove('loaded');
+//         document.querySelector('body').classList.remove('hold');
+//     }, 3000);
+//     setTimeout(() => {
+//         document.querySelector('nav').classList.add('loaded');
+//     }, 3500);
     
-    sessionStorage.setItem('hasRun', 'true');
+//     sessionStorage.setItem('hasRun', 'true');
 
-}
+// }
 
