@@ -973,8 +973,6 @@ a.button i
     position: relative;
 
     padding: 0 10px 30px;
-
-    text-align: right;
 }
 .my-work-filters span.category
 {
@@ -982,7 +980,7 @@ a.button i
 
     display: inline-block;
 
-    margin: 0 0 5px;
+    margin: 0 5px 5px 0;
     padding: 5px 10px;
 
     cursor: pointer;
@@ -998,11 +996,28 @@ a.button i
     color: #fff;
     background-color: #03648a;
 }
+.my-work-filters span.clear-filters
+{
+    font-size: 13px;
+
+    margin: 0 0 0 20px;
+
+    cursor: pointer;
+
+    color: #03648a;
+}
+.my-work-filters span.clear-filters:hover,
+.my-work-filters span.clear-filters:focus
+{
+    color: #0e3441;
+}
+.my-work-filters span.clear-filters i
+{
+    margin: 0 3px 0 0;
+}
 .my-work-filters-select
 {
     padding: 0 0 20px;
-
-    text-align: right;
 }
 .my-work .main-group
 {
@@ -1021,18 +1036,6 @@ a.button i
         opacity: 0;
     }
 }
-.my-work .main-group.hide-me
-{
-    display: none;
-
-    opacity: 0;
-}
-.my-work .main-group.locked
-{
-    display: block !important;
-
-    opacity: 1 !important;
-}
 .my-work-item
 {
     position: relative;
@@ -1040,14 +1043,14 @@ a.button i
     display: block;
 
     height: 100%;
-    margin: 0 10px 150px;
+    margin: 0 0 100px;
     padding: 0 0 30px;
 }
 @media (max-width: 991px)
 {
     .my-work-item
     {
-        margin: 0 10px 70px;
+        margin: 0 7px 70px;
     }
 }
 @media (max-width: 575px)
@@ -1152,9 +1155,9 @@ a.button i
 {
     position: relative;
 
-    height: 80vw;
+    height: 35vw;
     min-height: 300px;
-    max-height: 900px;
+    max-height: 800px;
 
     transition: all .5s ease-in-out;
 
@@ -1213,6 +1216,9 @@ a.button i
     width: 80%;
 
     pointer-events: none;
+    pointer-events: none;
+
+    opacity: 0;
 }
 .my-work-item-tags .category
 {
@@ -2742,6 +2748,30 @@ a.button i
 .interior-body-img.tcc-img-screenshot-1
 {
     width: calc(25% - 30px);
+}
+.interior-body-img.shd-img-guide
+{
+    padding: 0 0 130px;
+}
+.interior-body-img.shd-img-typo
+{
+    padding: 0 50px;
+}
+.interior-body-img.shd-img-examples
+{
+    padding: 50px 100px;
+}
+.interior-body-img.shd-img-cards,
+.interior-body-img.shd-img-shirt,
+.interior-body-img.shd-img-bottle
+{
+    padding: 0 50px;
+}
+.interior-body-img.shd-img-cards img,
+.interior-body-img.shd-img-shirt img,
+.interior-body-img.shd-img-bottle img
+{
+    max-height: 300px;
 }
 
 nav
