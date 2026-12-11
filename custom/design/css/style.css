@@ -325,6 +325,11 @@ blockquote
     background-color: #f6f4ef !important;
 }
 
+.f-panzoom__viewport
+{
+    padding: 20px;
+}
+
 body
 {
     overflow-x: hidden;
@@ -1684,6 +1689,41 @@ a.button i
 {
     color: #068;
 }
+.interior-header-img
+{
+    text-align: center;
+}
+.interior-header-img .view-link
+{
+    margin: 20px 0 0;
+}
+.interior-header-img .view-link .underline
+{
+    position: relative;
+
+    display: inline-block;
+}
+.interior-header-img .view-link .underline::before
+{
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+
+    content: '';
+    pointer-events: none;
+
+    background-image: url('https://benny-cho.github.io/design-portfolio/custom/design/images/underline.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.interior-header-img.addison-img-mac
+{
+    padding: 0 0 50px;
+}
 .interior-header-img.cmaa-img-screenshot-top
 {
     width: 80%;
@@ -1702,6 +1742,14 @@ a.button i
 .interior-header-img.lodo-img-journal
 {
     padding: 0 50px;
+
+    cursor: pointer;
+    transition: all .15s ease-in-out;
+}
+.interior-header-img.lodo-img-journal:hover,
+.interior-header-img.lodo-img-journal:focus
+{
+    opacity: .85;
 }
 .interior-header-img.lodo-img-journal img
 {
