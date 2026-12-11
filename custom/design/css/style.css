@@ -320,6 +320,11 @@ blockquote
     }
 }
 
+.f-panzoom__wrapper
+{
+    background-color: #f6f4ef !important;
+}
+
 body
 {
     overflow-x: hidden;
@@ -1912,12 +1917,18 @@ a.button i
 }
 .interior-body-img
 {
+    cursor: pointer;
     transition: all .15s ease-in-out;
 }
 .interior-body-img img
 {
     -o-object-position: top center;
        object-position: top center;
+}
+.interior-body-img:hover,
+.interior-body-img:focus
+{
+    opacity: .85;
 }
 .interior-body-img.mirasol-img-mood
 {
@@ -2524,41 +2535,61 @@ a.button i
 {
     max-height: 500px;
 }
+.interior-body-img.addison-img-before-1,
+.interior-body-img.addison-img-before-2
+{
+    margin: 0 30px 30px 0;
+}
+@media (max-width: 767px)
+{
+    .interior-body-img.addison-img-before-1,
+    .interior-body-img.addison-img-before-2
+    {
+        margin: 0 30px 30px;
+    }
+}
+@media (max-width: 767px)
+{
+    .interior-body-img.addison-img-before-2
+    {
+        margin: 0 15px 50px;
+    }
+}
 .interior-body-img.addison-img-mood
 {
-    padding: 0 0 150px;
+    margin: 0 0 150px;
 }
 @media (max-width: 991px)
 {
     .interior-body-img.addison-img-mood
     {
-        padding: 0 0 100px;
+        margin: 0 0 100px;
     }
 }
 .interior-body-img.addison-img-typo
 {
-    padding: 50px 0;
+    margin: 50px 0;
 }
 .interior-body-img.addison-img-tennis
 {
-    padding: 0 30px 100px 0;
+    margin: 0 30px 100px 0;
 }
 @media (max-width: 991px)
 {
     .interior-body-img.addison-img-tennis
     {
-        padding: 0 0 70px 0;
+        margin: 0 0 70px 0;
     }
 }
 .interior-body-img.addison-img-lifestyle
 {
-    padding: 0 0 0 30px;
+    margin: 0 0 0 30px;
 }
 @media (max-width: 991px)
 {
     .interior-body-img.addison-img-lifestyle
     {
-        padding: 30px 0 70px;
+        margin: 30px 0 70px;
     }
 }
 .interior-body-img.addison-img-screenshot-1,
