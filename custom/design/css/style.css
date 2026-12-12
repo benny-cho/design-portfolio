@@ -23,7 +23,7 @@
     }
     50%
     {
-        right: 30px;
+        right: 0;
 
         opacity: 1;
     }
@@ -1269,7 +1269,7 @@ a.button i
 }
 .my-work-item.case-study .screenshot-title-after
 {
-    right: 0;
+    right: -30px;
     left: auto;
 
     animation: slideshow-after 10s ease-in-out infinite;
@@ -1297,7 +1297,7 @@ a.button i
 }
 .my-work-item.case-study .screenshot-2
 {
-    right: 0;
+    right: -30px;
     left: auto;
 
     animation: slideshow-after 10s ease-in-out infinite;
