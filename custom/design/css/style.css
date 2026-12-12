@@ -2213,6 +2213,31 @@ a.button i
         font-size: 14px;
     }
 }
+.interior-body-img-alt.addison-img-pcoa
+{
+    height: 150px;
+    margin: 0 15px 50px 0;
+}
+@media (max-width: 991px)
+{
+    .interior-body-img-alt.addison-img-pcoa
+    {
+        margin: 0 0 50px 0;
+    }
+}
+.interior-body-img-alt.addison-img-pcoa img
+{
+    -o-object-position: right;
+       object-position: right;
+}
+@media (max-width: 991px)
+{
+    .interior-body-img-alt.addison-img-pcoa img
+    {
+        -o-object-position: center;
+           object-position: center;
+    }
+}
 .interior-body-img
 {
     cursor: pointer;
@@ -2888,31 +2913,6 @@ a.button i
     .interior-body-img.addison-img-lifestyle
     {
         margin: 30px 0 70px;
-    }
-}
-.interior-body-img.addison-img-pcoa
-{
-    height: 150px;
-    margin: 0 15px 50px 0;
-}
-@media (max-width: 991px)
-{
-    .interior-body-img.addison-img-pcoa
-    {
-        margin: 0 0 50px 0;
-    }
-}
-.interior-body-img.addison-img-pcoa img
-{
-    -o-object-position: right;
-       object-position: right;
-}
-@media (max-width: 991px)
-{
-    .interior-body-img.addison-img-pcoa img
-    {
-        -o-object-position: center;
-           object-position: center;
     }
 }
 .interior-body-img.addison-img-screenshot-1,
