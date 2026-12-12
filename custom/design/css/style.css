@@ -1110,6 +1110,8 @@ a.button i
 {
     display: block;
 
+    max-width: 50%;
+
     transition: all .15s ease-in-out;
 
     opacity: 1;
@@ -1405,7 +1407,7 @@ a.button i
     position: relative;
 
     height: 35vw;
-    min-height: 300px;
+    min-height: 500px;
     max-height: 800px;
 
     transition: all .5s ease-in-out;
