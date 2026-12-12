@@ -1,3 +1,37 @@
+@keyframes slideshow-before
+{
+    0%
+    {
+        opacity: 1;
+    }
+    50%
+    {
+        left: 30px;
+
+        opacity: 0;
+    }
+    100%
+    {
+        opacity: 1;
+    }
+}
+@keyframes slideshow-after
+{
+    0%
+    {
+        opacity: 0;
+    }
+    50%
+    {
+        right: 30px;
+
+        opacity: 1;
+    }
+    100%
+    {
+        opacity: 0;
+    }
+}
 body
 {
     font-size: 15px;
@@ -72,6 +106,19 @@ h1
         margin: 0 0 30px;
     }
 }
+@media (max-width: 575px)
+{
+    .h1,
+    .panel .h1,
+    .panel h1,
+    h1
+    {
+        font-size: 47px;
+        line-height: 57px;
+
+        margin: 0 0 30px;
+    }
+}
 
 .h2,
 .panel .h2,
@@ -96,6 +143,17 @@ h2
     {
         font-size: 34px;
         line-height: 44px;
+    }
+}
+@media (max-width: 575px)
+{
+    .h2,
+    .panel .h2,
+    .panel h2,
+    h2
+    {
+        font-size: 31px;
+        line-height: 41px;
     }
 }
 
@@ -167,8 +225,8 @@ h5
 .panel h6,
 h6
 {
-    font-family: 'Solway', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
-    font-size: 22px;
+    font-family: 'Instrument Sans', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    font-size: 20px;
     font-weight: 300;
     line-height: 26px;
 
@@ -318,6 +376,28 @@ blockquote
         font-size: 15px;
         line-height: 30px;
     }
+}
+
+.custom-btn,
+a.custom-btn
+{
+    line-height: 20px;
+
+    padding: 10px 15px;
+
+    text-align: center;
+
+    color: #071b28;
+    border-radius: 5px;
+    background-color: #fdbf24;
+}
+.custom-btn:hover,
+.custom-btn:focus,
+a.custom-btn:hover,
+a.custom-btn:focus
+{
+    color: #fff;
+    background-color: #068;
 }
 
 .f-panzoom__wrapper
@@ -909,7 +989,7 @@ a.button i
 {
     .my-work
     {
-        padding: 70px 0 50px;
+        padding: 70px 15px 50px;
     }
 }
 .my-work.is-visible .viewport-bg
@@ -992,6 +1072,7 @@ a.button i
     cursor: pointer;
     transition: all .15s ease-in-out;
 
+    color: #000;
     border-radius: 5px;
     background-color: #fdbf24;
 }
@@ -1032,6 +1113,8 @@ a.button i
     transition: all .15s ease-in-out;
 
     opacity: 1;
+
+    flex-grow: 1;
 }
 @starting-style
 {
@@ -1063,8 +1146,168 @@ a.button i
 {
     .my-work-item
     {
-        margin: 0 0 100px;
+        margin: 0 0 70px;
     }
+}
+.my-work-item.case-study
+{
+    margin: 0;
+    padding: 50px 50px 180px;
+}
+@media (max-width: 991px)
+{
+    .my-work-item.case-study
+    {
+        padding: 50px 30px 180px;
+    }
+}
+@media (max-width: 767px)
+{
+    .my-work-item.case-study
+    {
+        padding: 50px 30px 100px;
+    }
+}
+.my-work-item.case-study .h2
+{
+    margin: 0 0 40px;
+
+    transition: all .15s ease-in-out;
+}
+.my-work-item.case-study .h2:hover,
+.my-work-item.case-study .h2:focus
+{
+    color: #dfa71b;
+}
+.my-work-item.case-study .h6 .underline
+{
+    position: relative;
+
+    display: inline-block;
+}
+.my-work-item.case-study .h6 .underline::before
+{
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+
+    content: '';
+    pointer-events: none;
+
+    background-image: url('https://benny-cho.github.io/design-portfolio/custom/design/images/underline.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.my-work-item.case-study .h6
+{
+    margin: 0 0 40px;
+}
+.my-work-item.case-study::before
+{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: calc(100% - 135px);
+
+    content: '';
+    pointer-events: none;
+
+    border: 1px solid #98aeb5;
+}
+@media (max-width: 767px)
+{
+    .my-work-item.case-study::before
+    {
+        height: calc(100% - 50px);
+    }
+}
+.my-work-item.case-study .custom-btn
+{
+    margin: 0 10px 0 0;
+}
+@media (max-width: 991px)
+{
+    .my-work-item.case-study .custom-btn
+    {
+        display: block;
+
+        min-width: 150px;
+        max-width: 250px;
+        margin: 10px 0;
+    }
+}
+.my-work-item.case-study .screenshot
+{
+    position: absolute;
+    top: 0;
+}
+.my-work-item.case-study .screenshot-wrapper
+{
+    position: relative;
+
+    height: 200px;
+    margin: 90px 30px 0 0;
+}
+.my-work-item.case-study .screenshot-title
+{
+    position: absolute;
+    top: -35px;
+    right: auto;
+    left: 0;
+
+    width: 100%;
+}
+.my-work-item.case-study .screenshot-title-before
+{
+    animation: slideshow-before 10s ease-in-out infinite;
+}
+.my-work-item.case-study .screenshot-title-after
+{
+    right: 0;
+    left: auto;
+
+    animation: slideshow-after 10s ease-in-out infinite;
+    text-align: right;
+}
+.my-work-item.case-study .screenshot-1,
+.my-work-item.case-study .screenshot-2
+{
+    width: 100%;
+    height: 100%;
+}
+.my-work-item.case-study .screenshot-1
+{
+    right: auto;
+    left: 0;
+
+    animation: slideshow-before 10s ease-in-out infinite;
+
+    opacity: 1;
+}
+.my-work-item.case-study .screenshot-1 img
+{
+    -o-object-position: top left;
+       object-position: top left;
+}
+.my-work-item.case-study .screenshot-2
+{
+    right: 0;
+    left: auto;
+
+    animation: slideshow-after 10s ease-in-out infinite;
+
+    opacity: 0;
+}
+.my-work-item.case-study .screenshot-2 img
+{
+    -o-object-position: top right;
+       object-position: top right;
 }
 .my-work-item-wrapper
 {
@@ -1373,11 +1616,15 @@ a.button i
 }
 .connect-item .h1
 {
-    margin: 0 0 60px;
+    margin: 0 0 80px;
 }
 .connect-item .h4
 {
     margin: 0 0 25px;
+}
+.connect-item .h6
+{
+    margin: 30px 0 0;
 }
 .connect-item .underline
 {
@@ -1443,13 +1690,14 @@ a.button i
     max-width: 220px;
     margin: 20px auto 0;
 }
-.connect-social span
+.connect-social .h3
 {
-    margin: 0 0 15px;
+    margin: 0 0 50px;
 }
 .connect-social a
 {
     font-family: 'Solway', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    font-size: 22px;
     font-weight: 400;
 
     display: inline-block;
@@ -1755,98 +2003,6 @@ a.button i
 {
     height: 250px;
 }
-.interior-header-testimonial
-{
-    padding: 0 30px;
-}
-@media (max-width: 767px)
-{
-    .interior-header-testimonial
-    {
-        padding: 0 15px;
-    }
-}
-@media (max-width: 575px)
-{
-    .interior-header-testimonial
-    {
-        padding: 0;
-    }
-}
-.interior-header-testimonial-inner
-{
-    position: relative;
-
-    max-width: 720px;
-    margin: 50px auto 0;
-    padding: 50px 70px;
-
-    border: 1px solid #98aeb5;
-}
-@media (max-width: 767px)
-{
-    .interior-header-testimonial-inner
-    {
-        padding: 50px 30px;
-    }
-}
-.interior-header-testimonial-inner .stars
-{
-    position: absolute;
-    top: -12px;
-    right: 0;
-    left: 0;
-
-    width: 160px;
-    margin: 0 auto;
-
-    text-align: center;
-
-    background-color: #f6f4ef;
-}
-.interior-header-testimonial-inner .stars i
-{
-    color: #fdbf24;
-}
-.interior-header-testimonial-inner blockquote
-{
-    margin: 0;
-}
-.interior-header-testimonial-inner blockquote strong
-{
-    font-weight: 700;
-}
-.interior-header-testimonial-inner .author-name
-{
-    font-family: 'Caveat', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
-    font-size: 26px;
-
-    margin: 30px 0 10px;
-
-    color: #0e3441;
-}
-@media (max-width: 767px)
-{
-    .interior-header-testimonial-inner .author-name
-    {
-        font-size: 23px;
-    }
-}
-.interior-header-testimonial-inner .author-title
-{
-    font-family: 'Instrument Sans', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
-
-    margin: 5px 0 0 15px;
-
-    color: #0e3441;
-}
-@media (max-width: 767px)
-{
-    .interior-header-testimonial-inner .author-title
-    {
-        font-size: 14px;
-    }
-}
 .interior-body
 {
     position: relative;
@@ -1962,6 +2118,98 @@ a.button i
 .interior-body-text .h3
 {
     margin: 0 0 20px;
+}
+.interior-body-testimonial
+{
+    padding: 0 30px;
+}
+@media (max-width: 767px)
+{
+    .interior-body-testimonial
+    {
+        padding: 0 15px;
+    }
+}
+@media (max-width: 575px)
+{
+    .interior-body-testimonial
+    {
+        padding: 0;
+    }
+}
+.interior-body-testimonial-inner
+{
+    position: relative;
+
+    max-width: 900px;
+    margin: 50px auto 0;
+    padding: 50px 70px;
+
+    border: 1px solid #98aeb5;
+}
+@media (max-width: 767px)
+{
+    .interior-body-testimonial-inner
+    {
+        padding: 50px 30px;
+    }
+}
+.interior-body-testimonial-inner .stars
+{
+    position: absolute;
+    top: -12px;
+    right: 0;
+    left: 0;
+
+    width: 160px;
+    margin: 0 auto;
+
+    text-align: center;
+
+    background-color: #f6f4ef;
+}
+.interior-body-testimonial-inner .stars i
+{
+    color: #fdbf24;
+}
+.interior-body-testimonial-inner blockquote
+{
+    margin: 0;
+}
+.interior-body-testimonial-inner blockquote strong
+{
+    font-weight: 700;
+}
+.interior-body-testimonial-inner .author-name
+{
+    font-family: 'Caveat', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+    font-size: 26px;
+
+    margin: 30px 0 10px;
+
+    color: #0e3441;
+}
+@media (max-width: 767px)
+{
+    .interior-body-testimonial-inner .author-name
+    {
+        font-size: 23px;
+    }
+}
+.interior-body-testimonial-inner .author-title
+{
+    font-family: 'Instrument Sans', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+
+    margin: 5px 0 0 15px;
+
+    color: #0e3441;
+}
+@media (max-width: 767px)
+{
+    .interior-body-testimonial-inner .author-title
+    {
+        font-size: 14px;
+    }
 }
 .interior-body-img
 {
@@ -2616,7 +2864,7 @@ a.button i
 }
 .interior-body-img.addison-img-typo
 {
-    margin: 50px 0;
+    margin: 100px 0;
 }
 .interior-body-img.addison-img-tennis
 {
@@ -2638,6 +2886,31 @@ a.button i
     .interior-body-img.addison-img-lifestyle
     {
         margin: 30px 0 70px;
+    }
+}
+.interior-body-img.addison-img-pcoa
+{
+    height: 150px;
+    margin: 0 15px 50px 0;
+}
+@media (max-width: 991px)
+{
+    .interior-body-img.addison-img-pcoa
+    {
+        margin: 0 0 50px 0;
+    }
+}
+.interior-body-img.addison-img-pcoa img
+{
+    -o-object-position: right;
+       object-position: right;
+}
+@media (max-width: 991px)
+{
+    .interior-body-img.addison-img-pcoa img
+    {
+        -o-object-position: center;
+           object-position: center;
     }
 }
 .interior-body-img.addison-img-screenshot-1,
