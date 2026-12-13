@@ -2241,7 +2241,7 @@ a.button i
 }
 .interior-body-img
 {
-    cursor: pointer;
+    cursor: zoom-in;
     transition: all .15s ease-in-out;
 }
 .interior-body-img img
