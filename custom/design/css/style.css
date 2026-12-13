@@ -400,14 +400,11 @@ a.custom-btn:focus
     background-color: #068;
 }
 
-.f-panzoom__wrapper
-{
-    background-color: #f6f4ef !important;
-}
-
 .f-panzoom__viewport
 {
     padding: 20px;
+
+    background-color: #f6f4ef !important;
 }
 
 body
@@ -2121,6 +2118,10 @@ a.button i
 {
     margin: 0 0 20px;
 }
+.interior-body-text ul li
+{
+    margin: 0 0 10px;
+}
 .interior-body-testimonial
 {
     padding: 0 30px;
@@ -2891,7 +2892,7 @@ a.button i
 }
 .interior-body-img.addison-img-typo
 {
-    margin: 100px 0;
+    margin: 100px 0 130px;
 }
 .interior-body-img.addison-img-tennis
 {
