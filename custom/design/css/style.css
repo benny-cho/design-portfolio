@@ -2114,6 +2114,24 @@ a.button i
         padding: 0 15px 20px;
     }
 }
+.interior-body-text.nudge
+{
+    padding: 100px 30px 20px;
+}
+@media (max-width: 991px)
+{
+    .interior-body-text.nudge
+    {
+        padding: 30px 15px 20px;
+    }
+}
+@media (max-width: 767px)
+{
+    .interior-body-text.nudge
+    {
+        padding: 0 15px 20px;
+    }
+}
 .interior-body-text .h3
 {
     margin: 0 0 20px;
@@ -3107,6 +3125,18 @@ a.button i
 .interior-body-img.tcc-img-screenshot-1
 {
     width: calc(25% - 30px);
+}
+.interior-body-img.nashawtuc-img-mood
+{
+    margin: 0 0 130px;
+}
+.interior-body-img.nashawtuc-img-icons
+{
+    margin: 50px 0 100px;
+}
+.interior-body-img.nashawtuc-img-golf
+{
+    margin: 100px 0 0;
 }
 .interior-body-img.shd-img-guide
 {
