@@ -525,7 +525,7 @@ a.button i
     transition: all .25s ease-in-out;
 }
 
-.about-me
+.intro
 {
     position: relative;
     z-index: 5;
@@ -538,91 +538,65 @@ a.button i
 }
 @media (max-width: 1199px)
 {
-    .about-me
+    .intro
     {
         padding: 200px 30px 0;
     }
 }
 @media (max-width: 991px)
 {
-    .about-me
+    .intro
     {
         padding: 150px 30px 0;
     }
 }
 @media (max-width: 767px)
 {
-    .about-me
+    .intro
     {
         padding: 150px 15px 0;
     }
 }
 @media (max-width: 575px)
 {
-    .about-me
+    .intro
     {
         padding: 150px 0 0;
     }
 }
-.about-me .container-fluid
+.intro .container-fluid
 {
     position: relative;
     z-index: 10;
 }
-.about-me #about
+.intro #intro
 {
     position: absolute;
     top: -100px;
 }
-.about-me-top-wrapper
+.intro-top-wrapper
 {
-    padding: 0 0 170px;
+    padding: 0 0 150px;
 }
-.about-me-top-wrapper.is-visible .about-me-header
+.intro-top-wrapper.is-visible .intro-header
 {
     left: 0;
 
     opacity: 1;
 }
-.about-me-top-wrapper.is-visible .about-me-headshot
+.intro-top-wrapper.is-visible .intro-headshot
 {
     top: 0;
 
     opacity: 1;
 }
-.about-me-top-wrapper.is-visible .about-me-quote
+.intro-top-wrapper.is-visible .intro-quote
 {
     top: 0;
 
     opacity: 1;
 }
-.about-me-bottom-wrapper
-{
-    position: relative;
-
-    margin: 0 0 100px;
-}
-.about-me-bottom-wrapper::before,
-.about-me-bottom-wrapper::after
-{
-    position: absolute;
-    top: -70px;
-    left: 5px;
-
-    width: calc(100% - 10px);
-    height: 1px;
-
-    content: '';
-    pointer-events: none;
-
-    background-color: #98aeb5;
-}
-.about-me-bottom-wrapper::after
-{
-    top: auto;
-    bottom: -70px;
-}
-.about-me-headshot
+.intro-headshot
 {
     position: relative;
     top: -20px;
@@ -634,12 +608,12 @@ a.button i
 }
 @media (max-width: 767px)
 {
-    .about-me-headshot
+    .intro-headshot
     {
         margin: 30px 0 0;
     }
 }
-.about-me-headshot img
+.intro-headshot img
 {
     width: 250px;
     height: 250px;
@@ -648,7 +622,7 @@ a.button i
     border-radius: 100%;
     box-shadow: 12px 14px 26px rgba(0, 0, 0, .25);
 }
-.about-me-quote
+.intro-quote
 {
     position: relative;
     top: 20px;
@@ -661,7 +635,7 @@ a.button i
 
     opacity: 0;
 }
-.about-me-header
+.intro-header
 {
     position: relative;
     left: -20px;
@@ -674,53 +648,53 @@ a.button i
 }
 @media (max-width: 1199px)
 {
-    .about-me-header
+    .intro-header
     {
         padding: 0 50px;
     }
 }
 @media (max-width: 991px)
 {
-    .about-me-header
+    .intro-header
     {
         padding: 0;
     }
 }
 @media (max-width: 767px)
 {
-    .about-me-header
+    .intro-header
     {
         max-width: 400px;
         margin: 0 auto;
     }
 }
-.about-me-header h1,
-.about-me-header .h1
+.intro-header h1,
+.intro-header .h1
 {
     margin: 0 0 60px;
 }
-.about-me-header h3,
-.about-me-header .h3
+.intro-header h3,
+.intro-header .h3
 {
     margin: 15px 0 30px;
 }
-.about-me-header h4,
-.about-me-header .h4
+.intro-header h4,
+.intro-header .h4
 {
     margin: 0 4px;
 }
-.about-me-header h5,
-.about-me-header .h5
+.intro-header h5,
+.intro-header .h5
 {
     margin: 0 0 30px;
 }
-.about-me-header .underline
+.intro-header .underline
 {
     position: relative;
 
     display: inline-block;
 }
-.about-me-header .underline::before
+.intro-header .underline::before
 {
     position: absolute;
     top: calc(100% + 5px);
@@ -737,124 +711,7 @@ a.button i
     background-repeat: no-repeat;
     background-size: contain;
 }
-.about-me-images
-{
-    position: relative;
-
-    height: 100%;
-    margin: 150px 0 -5px;
-}
-.about-me-images-slide
-{
-    position: relative;
-    left: 0;
-
-    float: left;
-
-    width: calc(16.66666% - 10px);
-    height: 25vh;
-}
-@media (max-width: 991px)
-{
-    .about-me-images-slide
-    {
-        width: calc(33.33% - 10px);
-        height: 27vw;
-    }
-}
-@media (max-width: 767px)
-{
-    .about-me-images-slide
-    {
-        height: 30vw;
-    }
-}
-.about-me-images.is-visible .about-me-images-slide
-{
-    top: 0;
-
-    opacity: 1;
-}
-.about-me-images .img-1
-{
-    z-index: 10;
-    top: 10px;
-
-    max-height: 900px;
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-@media (max-width: 991px)
-{
-    .about-me-images .img-1
-    {
-        top: 30px;
-        left: 0;
-
-        max-height: 500px;
-
-        opacity: 0;
-    }
-}
-.about-me-images .img-2
-{
-    z-index: 1;
-    top: 40px;
-
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-.about-me-images .img-3
-{
-    z-index: 5;
-    top: 60px;
-
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-.about-me-images .img-4
-{
-    z-index: 5;
-    top: 80px;
-
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-.about-me-images .img-5
-{
-    z-index: 15;
-    top: 100px;
-
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-.about-me-images .img-6
-{
-    z-index: 10;
-    top: 120px;
-
-    margin: 5px;
-
-    transition: all 1.5s ease-in-out;
-
-    opacity: 0;
-}
-.about-me-desc
+.intro-desc
 {
     position: relative;
     left: -30px;
@@ -865,104 +722,11 @@ a.button i
 
     opacity: 0;
 }
-.about-me-desc.is-visible
+.intro-desc.is-visible
 {
     left: 0;
 
     opacity: 1;
-}
-.about-me-text
-{
-    position: relative;
-
-    padding: 0 100px 0 0;
-
-    transition: transform var(--animation-speed, 1s) ease, opacity var(--animation-speed, 1s) ease;
-    transform: translateY(20px);
-}
-@media (max-width: 991px)
-{
-    .about-me-text
-    {
-        padding: 0 50px 0 0;
-
-        transform: none;
-    }
-}
-@media (max-width: 767px)
-{
-    .about-me-text
-    {
-        padding: 30px 0 0;
-
-        transform: none;
-    }
-}
-@media (max-width: 575px)
-{
-    .about-me-text
-    {
-        padding: 30px 5px 0;
-
-        transform: none;
-    }
-}
-.about-me-text.is-visible
-{
-    transform: translateY(0);
-}
-.about-me-text.is-visible .info-item
-{
-    top: 0;
-
-    opacity: 1;
-}
-.about-me-text .info-item
-{
-    position: relative;
-    top: 20px;
-
-    padding: 0 0 30px;
-
-    transition: transform var(--animation-speed, 1s) ease, opacity var(--animation-speed, 1s) ease;
-
-    opacity: 0;
-}
-.about-me-text .info-item strong
-{
-    position: relative;
-}
-.about-me-text .info-item h2,
-.about-me-text .info-item .h2
-{
-    margin: 0 0 30px;
-}
-.about-me-text .info-item .h5
-{
-    margin: 15px 0 30px;
-}
-.about-me-text .info-item .underline
-{
-    position: relative;
-
-    display: inline-block;
-}
-.about-me-text .info-item .underline::before
-{
-    position: absolute;
-    top: calc(100% + 5px);
-    left: 0;
-
-    width: 100%;
-    max-width: 600px;
-    height: 100%;
-
-    content: '';
-    pointer-events: none;
-
-    background-image: url('https://benny-cho.github.io/design-portfolio/custom/design/images/underline.svg');
-    background-repeat: no-repeat;
-    background-size: contain;
 }
 
 .my-work
@@ -1527,17 +1291,280 @@ a.button i
     background: linear-gradient(180deg, rgba(7, 27, 40, 0) 10%, #071b28 100%);
 }
 
+.about-me
+{
+    padding: 100px 100px 0;
+}
+@media (max-width: 1199px)
+{
+    .about-me
+    {
+        padding: 100px 30px 0;
+    }
+}
+@media (max-width: 767px)
+{
+    .about-me
+    {
+        padding: 100px 15px 0;
+    }
+}
+@media (max-width: 575px)
+{
+    .about-me
+    {
+        padding: 100px 0 0;
+    }
+}
+.about-me-bottom-wrapper
+{
+    position: relative;
+    z-index: 10;
+
+    margin: 0 0 100px;
+}
+.about-me-bottom-wrapper::before,
+.about-me-bottom-wrapper::after
+{
+    position: absolute;
+    top: -70px;
+    left: 5px;
+
+    width: calc(100% - 10px);
+    height: 1px;
+
+    content: '';
+    pointer-events: none;
+
+    background-color: #98aeb5;
+}
+.about-me-bottom-wrapper::after
+{
+    top: auto;
+    bottom: -70px;
+}
+.about-me-images
+{
+    position: relative;
+
+    height: 100%;
+    margin: 100px 0 -5px;
+}
+.about-me-images-slide
+{
+    position: relative;
+    left: 0;
+
+    float: left;
+
+    width: calc(16.66666% - 10px);
+    height: 25vh;
+}
+@media (max-width: 991px)
+{
+    .about-me-images-slide
+    {
+        width: calc(33.33% - 10px);
+        height: 27vw;
+    }
+}
+@media (max-width: 767px)
+{
+    .about-me-images-slide
+    {
+        height: 30vw;
+    }
+}
+.about-me-images.is-visible .about-me-images-slide
+{
+    top: 0;
+
+    opacity: 1;
+}
+.about-me-images .img-1
+{
+    z-index: 10;
+    top: 10px;
+
+    max-height: 900px;
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+@media (max-width: 991px)
+{
+    .about-me-images .img-1
+    {
+        top: 30px;
+        left: 0;
+
+        max-height: 500px;
+
+        opacity: 0;
+    }
+}
+.about-me-images .img-2
+{
+    z-index: 10;
+    top: 40px;
+
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+.about-me-images .img-3
+{
+    z-index: 5;
+    top: 60px;
+
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+.about-me-images .img-4
+{
+    z-index: 5;
+    top: 80px;
+
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+.about-me-images .img-5
+{
+    z-index: 15;
+    top: 100px;
+
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+.about-me-images .img-6
+{
+    z-index: 10;
+    top: 120px;
+
+    margin: 5px;
+
+    transition: all 1.5s ease-in-out;
+
+    opacity: 0;
+}
+.about-me-text
+{
+    position: relative;
+
+    padding: 0 100px 0 0;
+
+    transition: transform var(--animation-speed, 1s) ease, opacity var(--animation-speed, 1s) ease;
+    transform: translateY(20px);
+}
+@media (max-width: 991px)
+{
+    .about-me-text
+    {
+        padding: 0 50px 0 0;
+
+        transform: none;
+    }
+}
+@media (max-width: 767px)
+{
+    .about-me-text
+    {
+        padding: 30px 0 0;
+
+        transform: none;
+    }
+}
+@media (max-width: 575px)
+{
+    .about-me-text
+    {
+        padding: 30px 5px 0;
+
+        transform: none;
+    }
+}
+.about-me-text.is-visible
+{
+    transform: translateY(0);
+}
+.about-me-text.is-visible .info-item
+{
+    top: 0;
+
+    opacity: 1;
+}
+.about-me-text .info-item
+{
+    position: relative;
+    top: 20px;
+
+    padding: 0 0 30px;
+
+    transition: transform var(--animation-speed, 1s) ease, opacity var(--animation-speed, 1s) ease;
+
+    opacity: 0;
+}
+.about-me-text .info-item strong
+{
+    position: relative;
+}
+.about-me-text .info-item h2,
+.about-me-text .info-item .h2
+{
+    margin: 0 0 30px;
+}
+.about-me-text .info-item .h5
+{
+    margin: 15px 0 30px;
+}
+.about-me-text .info-item .underline
+{
+    position: relative;
+
+    display: inline-block;
+}
+.about-me-text .info-item .underline::before
+{
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+
+    content: '';
+    pointer-events: none;
+
+    background-image: url('https://benny-cho.github.io/design-portfolio/custom/design/images/underline.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
 .connect
 {
     position: relative;
 
-    padding: 100px 115px 200px;
+    padding: 150px 115px 200px;
 }
 @media (max-width: 1199px)
 {
     .connect
     {
-        padding: 100px 40px 200px;
+        padding: 150px 40px 200px;
     }
 }
 @media (max-width: 991px)
